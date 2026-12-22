@@ -1,0 +1,8 @@
+POST http://localhost:8080/notes/
+Content-Type: application/json
+Authorization: Bearer YOUR_AUTH_TOKEN
+
+{
+  "title": "Hey there! This is title",
+  "note": "Write note here..."
+}
