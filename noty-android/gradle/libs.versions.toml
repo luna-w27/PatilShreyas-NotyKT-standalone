@@ -38,7 +38,7 @@ hiltComposeNav = "1.3.0"
 
 # Dagger Hilt
 daggerHilt = "2.59.2"
-jetpackHilt = "1.3.0"
+jetpackHilt = "1.4.0"
 
 # Retrofit and OkHttp
 retrofit = "3.0.0"
